@@ -2476,7 +2476,7 @@ dd.nothere{color:#ffcfc8}
     full: { name: 'Full · 75 min', blurb: 'Warm-up, seated mobility, then eight stretches, five 60-second holds each.', warmup: 2, mobility: 2, setup: 15, swap: 15, items: each(ORDER, 5, 60, 15) },
     gentle: { name: 'Gentle · 37 min', blurb: 'Same opening, then two 30-second holds per stretch. Good for a first try.', warmup: 2, mobility: 2, setup: 15, swap: 15, items: each(ORDER, 2, 30, 15) },
     superset: { name: 'Supersets · 75 min', blurb: 'The Full routine with two pairs that alternate hold by hold.', warmup: 2, mobility: 2, setup: 15, swap: 15, items: each(SUPER, 5, 60, 15, ['doorway', 'quad']) },
-    efficient: { name: 'Efficient · 40 min', blurb: 'Five multi-muscle stretches after a short warm-up: five 60-second holds for the two-sided ones, three on each side for the one-sided ones.', warmup: 1, mobility: 0, setup: 15, swap: 15, items: EFFICIENT.map((id) => ({ id, holds: ['ninety', 'sidequad', 'openbook'].includes(id) ? 3 : 5, hold: 60, rest: 15, pair: false, ...(['ninety', 'sidequad', 'openbook'].includes(id) ? { swap: 15 } : {}) })) }
+    efficient: { name: 'Efficient · 26 min', blurb: 'Five multi-muscle stretches after a short warm-up, meant for three times a week: five 30-second holds for the two-sided ones, three on each side for the one-sided ones.', warmup: 1, mobility: 0, setup: 15, swap: 15, items: EFFICIENT.map((id) => ({ id, holds: ['ninety', 'sidequad', 'openbook'].includes(id) ? 3 : 5, hold: 30, rest: 15, pair: false, ...(['ninety', 'sidequad', 'openbook'].includes(id) ? { swap: 15 } : {}) })) }
   };
   const PRESET_KEYS = ['full', 'gentle', 'superset', 'efficient'];
 
